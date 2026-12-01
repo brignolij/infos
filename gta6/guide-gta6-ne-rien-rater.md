@@ -46,11 +46,33 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 → https://www.powerpyx.com/gta-6-tips-tricks/
 → https://www.redbull.com/au-en/gta-6-daily-routine-guide
 
+## Quel personnage choisir ? (Jason ou Lucia)
+Ce qui est établi :
+- Jason et Lucia ont chacun leurs stats. Un boost va uniquement au personnage qui termine la quête, il ne passe pas à l'autre.
+- Aucun des deux n'a de capacité propre : mêmes stats, même ralenti. Pas de « meilleur » choix en jeu.
+- Tu joues Jason seul au chapitre 1. Lucia n'est jouable qu'à partir du chapitre 2 (environ 30 % de l'histoire).
+- S'entraîner à deux (salle) donne les mêmes gains au partenaire. Ça ne concerne pas les quêtes cachées.
+- Force et Cardio reculent si tu arrêtes de t'entraîner. Les boosts permanents, non.
+Mon raisonnement (pas un avis des sources) :
+- Concentre les boosts sur le personnage que tu joueras le plus.
+- Je n'ai trouvé aucune source qui confirme qu'on peut refaire une quête avec l'autre personnage. Ne pars pas du principe que tu pourras « rattraper » l'autre.
+- ❓ Un joueur sur GameFAQs rapporte que l'OVNI pourrait être obtenu par les deux. Non confirmé.
+Cas particuliers :
+- Rhum de Shirley : Jason seulement (chap. 1).
+- La chasse finale : un seul personnage. GTABase conseille Lucia (voir la fiche).
+- OVNI et Vaincre Satan : à faire seul, sans partenaire.
+- Fraise de Kyle : seul le personnage qui mène « Collecter des produits chimiques » est connu pour recevoir le boost.
+→ https://www.gtaboss.gg/gta-6/guides/gta-6-permanent-stat-upgrades
+→ https://gta6autos.com/guides/permanent-stat-boosts/
+→ https://scrollgta6.com/blog/gta-6-jason-vs-lucia/
+→ https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-how-to-switch-jason-lucia
+
 ## Ordre conseillé
-1. Chap. 1 : le rhum de Shirley (avant Piège à touristes) et La chasse finale.
-2. Chap. 2 : fraise de Kyle, Enlèvement par des extraterrestres et Vaincre Satan (de nuit), Excursion aux champignons.
+1. Chap. 1 : le rhum de Shirley (⚠️ avant Piège à touristes, avec Jason).
+2. Chap. 2 : fraise de Kyle, Enlèvement par des extraterrestres et Vaincre Satan (de nuit, seul), Excursion aux champignons.
 3. Chap. 3 : Projet Rumba.
-4. Dès que tu les croises : iguanes, stands de tir, méditation.
+4. Quand tu veux, sans date limite connue : La chasse finale (idéalement avec Lucia, donc après le chap. 2).
+5. Dès que tu les croises : iguanes, stands de tir, méditation, Experimental Drug.
 
 ## Les boosts cachés, un par un
 
@@ -60,16 +82,20 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 - Pour démarrer : Shirley t'appelle quand tu passes près de chez elle. Arrête-toi et parle-lui.
 - Étapes : va au Three Sheets Liquor (au sud), demande son rhum, rapporte-le à Shirley.
 - Limite : disparaît dès que tu lances Piège à touristes (Tourist Trap).
+- ❓ La plupart des sites parlent d'un boost permanent de Focus. GTA Boss le décrit plutôt comme un petit gain progressif. Fais-le quand même : c'est le seul à disparaître.
 → https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/
+→ https://gta6autos.com/guides/permanent-stat-boosts/
 
 ▶ LA CHASSE FINALE (The Final Flush) — Endurance ⭐
-- Dès quand : chapitre 1 (mission secondaire du Dr Merle). Jouable avec Jason ou Lucia.
+- Dès quand : disponible dès le chapitre 1, sans date limite connue (aucun guide ne la dit manquable, mais personne ne l'a testé). Tu peux donc la faire plus tard.
 - Pour démarrer : la mission est cachée, aucun marqueur sur la carte. Trouve une affiche artisanale « No Flushers » (« Ne pas tirer la chasse ») et scanne son code QR avec WAiNK. Tu reçois un SMS : réponds « TRUTH » (VÉRITÉ).
   Affiches faciles : toilettes hommes à l'extrémité nord de Corsair Key (comté de Mariana, nord-est de Key Lento) ; toilettes du camping à l'est de Watson Bay ; toilettes femmes du club Nine1Nine à Salton (Vice City).
 - Étape 2 : le second SMS donne rendez-vous chez Frank's Waffles à Tequesta (Vice City). Va-y le soir : en journée, la mission est verrouillée et l'homme n'est pas là. Il te demandera un code noté dans le SMS.
 - Étape 3 : conduis la camionnette du Dr Merle jusqu'à Gloriana Key (station d'épuration). Surveille le portail, mens aux ouvriers, entre par la porte latérale, trouve le passage vers la chambre.
 - Fin (spoiler) : appuie sur le bouton rouge pour « flusher » Merle, puis entre toi-même dans la chambre. Tu te réveilles devant ta planque avec l'Endurance max augmentée. Un niveau de recherche d'une étoile se déclenche.
-- Limite : ⚠️ le boost va à un seul personnage, celui qui joue la mission. Choisis bien (Lucia fait plus de courses plus tard). Si tu sors sans entrer dans la chambre, tu rates le boost.
+- Quel personnage : un seul peut la faire. GTABase conseille Lucia : plusieurs missions de l'histoire la font beaucoup sprinter, donc plus d'Endurance lui sert. Ce conseil ne vient que de GTABase (gta6autos le reprend), je ne l'ai pas vérifié en jeu. La page liste les deux comme jouables. Lucia n'étant jouable qu'à partir du chapitre 2, fais-la après le déblocage du changement de personnage.
+- ❓ On ne sait pas si l'autre personnage profite aussi du boost (GTA Boss).
+- Limite : ⚠️ si tu sors de l'usine sans entrer dans la chambre, tu rates le boost.
 → https://www.gtabase.com/fr/gta-6/etrangers/la-chasse-finale
 → https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/
 → https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase
@@ -79,13 +105,16 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 - Où : Starlet Motel (Port Gellhorn), puis McKittrick Farm
 - Pour démarrer : scanne avec WAiNK le flyer de pilote devant la réception du motel.
 - Étapes : va à la ferme, finis le travail d'épandage. Reviens pour la mission suivante (récupérer des produits chimiques). Choisis « Eat » (manger) quand Kyle propose la fraise mutante.
-- Limite : si tu refuses, pas de boost.
+- Limite : si tu refuses, pas de boost. Seul le personnage qui mène « Collecter des produits chimiques pour Kyle » est connu pour le recevoir. Les fraises du grenier, plus tard, ne donnent qu'un bonus temporaire (et le plateau peut être vide).
+- Raté ? Kyle la repropose au chapitre 3 (GTA Boss).
 → https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/
+→ https://www.gtaboss.gg/gta-6/guides/gta-6-mutated-strawberries
 
 ▶ ENLÈVEMENT PAR DES EXTRATERRESTRES (UFO Abduction) — Santé + Endurance + Focus ⭐ (spoiler)
 - Dès quand : chapitre 2 (environ 2 h de jeu)
 - Où : route de campagne à l'est de Port Gellhorn (comté de Kelly), près du Starlet Motel
-- Quand : la nuit (vers 2 h du matin)
+- Quand : la nuit (vers 2 h du matin, dès minuit selon GTA Boss)
+- Condition : y aller SEUL, sans ton partenaire. Le boost va au personnage enlevé.
 - Pour démarrer : cherche une voiture abandonnée, portes ouvertes, phares clignotants, alarme. Si elle n'apparaît pas, réessaie une autre nuit.
 - Étapes : suis les vêtements dans les bois, libère la femme et rapporte sa voiture. Après l'enlèvement, dors avec le même personnage jusqu'au rêve d'alien. Résous le puzzle, puis rends-toi à l'installation de recherche au sud de Leonida pour sauver l'alien.
 - Bonus : trophée « The Truth Is Out There ».
@@ -95,7 +124,8 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 ▶ VAINCRE SATAN (Defeat Satan), alias « Circles of Hell » — Santé + fusil unique ⭐
 - Dès quand : chapitre 2
 - Où : garage à la lueur rouge, nord de Port Gellhorn (graffiti « Welcome to Hellhole »)
-- Quand : entre 22 h et 4 h en jeu
+- Quand : entre 22 h et 4 h en jeu (les guides donnent des fenêtres un peu différentes). Si le garage est fermé, reviens une autre nuit.
+- Condition : y aller SEUL (si tu viens avec ton partenaire ou l'appelles, le garage reste fermé).
 - Pour démarrer : parle aux gens dans le garage (deux métalleux organisent une fête).
 - Étapes : termine l'affrontement. Au réveil au camping de montagne, prends le Hellspawn Comshot 12 appuyé contre le trône avant de partir.
 - Limite : ⚠️ le fusil est perdu si tu pars sans le prendre.
@@ -103,7 +133,7 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 → https://www.vice.com/en/article/gta-6-hellspawn-shotgun-satan-easter-egg/
 
 ▶ EXCURSION AUX CHAMPIGNONS (parcours d'obstacles) (Mushroom Trip (Obstacle Course)) — Endurance
-- Dès quand : chapitre 2
+- Dès quand : ❓ GTABase dit chapitre 2. GTA Boss la dit ouverte sans mission dès le monde libre (Jason), puis à Lucia quand elle est jouable.
 - Où : chantier près du Lake Tallaloko, au nord de Milliport
 - Pour démarrer : un colis suspect dans un conteneur (interaction « ??? »).
 - Étapes : traverse les caisses et les troncs jusqu'à l'arrivée. Le personnage qui termine reçoit le boost.
@@ -119,7 +149,7 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 → https://www.videogameschronicle.com/guide/gta-6-brainwashing-questline-walkthrough-how-to-get-a-permanent-focus-boost/
 
 ▶ DÉFI DES IGUANES — Focus
-- Dès quand : chapitre non précisé (absent de la liste GTABase, ressemble à un événement du monde)
+- Dès quand : chapitre 2 selon gta6autos (absent de la liste GTABase, ressemble à un événement du monde). ❓ Un guide dit qu'il peut être raté après le chapitre 3 : ne le laisse pas trop tard.
 - Où : bois près du chantier routier, à l'est de Port Gellhorn
 - Pour démarrer : écoute les coups de feu, ramasse le fusil près du groupe.
 - Étapes : fais le tour d'essai, accepte le pari de 250 $ et gagne.
@@ -139,15 +169,35 @@ Chapitres : 1 Tout comme le paradis (Just Like Paradise) · 2 Le paradis perdu (
 → https://www.powerpyx.com/gta-6-all-meditation-spot-locations/
 → https://game-checklists.com/gta6/meditation-spots-checklist/
 
+▶ EXPERIMENTAL DRUG (Mill Station Radar Base) — Santé ❓
+- Dès quand : aucun chapitre précisé
+- Où : Mill Station Radar Base, planque de gang à Grassrivers, au nord de Watson Bay
+- Pour démarrer : c'est un braquage de planque, attends-toi à un combat. Entre par le nord, monte sur la guérite, prends l'échelle derrière le buggy noir jusqu'au toit et la trappe ouverte. Le produit est sur la table à côté du fauteuil, dans la pièce d'angle avant.
+- Bonus : fusil Hostile Super400 dans la caisse d'armes du dépôt, lance-grenades dans la cabane du toit.
+- ❓ Cité seulement par gta6autos et gta6.house. Absent des listes de VICE, GamesRadar et GTA Boss.
+→ https://gta6autos.com/guides/permanent-stat-boosts/
+→ https://gta6.house/library/items/experimental-drug
+
+▶ FONTAINE DE JOUVENCE (Fountain of Youth, Capri) — Santé + Endurance + Focus, MAIS TEMPORAIRE
+- Dès quand : chapitre 1, dès que tu peux explorer
+- Où : parc du sud de Capri, sous un kiosque, près de l'armurerie (panneau en espagnol)
+- Pour démarrer : bois à la fontaine.
+- À savoir : ce n'est PAS un boost permanent. Les notifications disent « boost » et les guides parlent d'un coup de fouet temporaire. Quelques posts disent « permanent », mais un joueur l'a testée sur GameFAQs : temporaire. Reviens quelques jours de jeu plus tard pour le refaire. Pratique avant une mission difficile.
+- Attention : certains policiers de Capri sont corrompus, évite les ennuis sur place.
+→ https://gamerant.com/gta-6-where-find-fountain-of-youth-location/
+→ https://vicecitydb.org/easter-eggs/capri-fountain-of-youth
+→ https://gamefaqs.gamespot.com/boards/375801-grand-theft-auto-vi/81218188
+
 ▶ PETIT BONUS : le chasseur blessé (Grassrivers) — petit boost de Focus + fusil Hunter's Laird 350
 - Où : route des marais au sud de Hamlet, deux chasseurs dont un blessé
 - Étapes : aide-les à récupérer leur pick-up, puis emmène le blessé aux urgences d'un hôpital.
 → https://game-checklists.com/gta6/weapons-checklist/
 
 Récap :
-- Santé : Vaincre Satan, Enlèvement par des extraterrestres
+- Santé : Vaincre Satan, Enlèvement par des extraterrestres, Experimental Drug ❓
 - Endurance : La chasse finale, fraise de Kyle, Excursion aux champignons, Enlèvement par des extraterrestres
 - Focus : rhum de Shirley, Projet Rumba, iguanes, stands de tir, méditation, chasseur blessé, Enlèvement par des extraterrestres
+- Temporaire seulement : Fontaine de jouvence (Capri), repas et boissons
 
 → https://www.vice.com/en/article/gta-6-permanent-stat-boosts/
 → https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/
